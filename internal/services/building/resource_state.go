@@ -1,4 +1,4 @@
-// state.go
+// state.go (dummy change to show the PR checks)
 package building
 
 import (
